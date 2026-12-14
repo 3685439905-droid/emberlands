@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101b1b"><title>余烬之地 · Emberlands</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+  <canvas id="world" aria-label="余烬之地游戏画面"></canvas>
+  <div id="hud" class="hidden">
+    <div class="topline"><div class="brand">余烬之地 <small>EMBERLANDS</small></div><div class="stats"><span>❤ <b id="hp">100</b></span><span>✦ <b id="xp">0</b></span><span>◈ <b id="coins">12</b></span></div><button id="pauseBtn" class="iconbtn">Ⅱ</button></div>
+    <div class="quest"><small>当前旅途</small><strong id="questText">寻找守夜人艾琳</strong><div class="progress"><i id="questProgress"></i></div></div>
+    <div id="hint" class="hint">WASD / 方向键移动 · 靠近人物互动</div>
+    <div class="quick"><button data-panel="inventory">背包 <kbd>I</kbd></button><button data-panel="equipment">装备 <kbd>E</kbd></button><button data-panel="quests">任务 <kbd>J</kbd></button><button data-panel="save">存档 <kbd>K</kbd></button></div>
+    <div class="mobile-controls"><div id="stick" class="stick"><i></i></div><button id="talkTouch">互动</button><button id="attackTouch">攻击</button></div>
+  </div>
+  <section id="menu" class="screen">
+    <div class="menu-art"><div class="moon"></div><div class="menu-forest"></div><div class="fireglow"></div></div>
+    <div class="menu-content"><p class="eyebrow">一个关于余烬、森林与归途的故事</p><h1>余烬之地</h1><p class="subtitle">EMBERLANDS</p><div class="menu-buttons"><button id="startBtn" class="primary">开始旅途 <span>→</span></button><button id="worldSaveBtn">世界存档</button><button id="settingsBtn">游戏设置</button></div><p class="version">初版 · 0.1.0　|　离线自动保存</p></div>
+  </section>
+  <section id="panel" class="panel hidden"><div class="panel-card"><button id="closePanel" class="close">×</button><div id="panelBody"></div></div></section>
+  <section id="dialog" class="dialog hidden"><div class="dialog-card"><div class="speaker" id="speaker">艾琳 · 守夜人</div><p id="dialogText"></p><div id="dialogChoices"></div></div></section>
+  <section id="toast" class="toast hidden"></section>
+</main>
+<script src="game.js"></script>
+</body></html>
